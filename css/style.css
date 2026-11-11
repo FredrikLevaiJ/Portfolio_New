@@ -1,0 +1,38 @@
+* {
+    display: block;
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: white;
+}
+
+header {
+    margin: auto;
+    width: 80%;
+    position: fixed;
+}
+
+header nav {
+    margin: auto;
+    display: flex;
+}
+
+header nav li {
+    margin: auto;
+}
+
+header nav li a {
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+main {
+    margin: auto;
+    width: 80%;
+}
+
+section {
+    margin: auto;
+    width: 80%;
+    height: 100vh;
+}
