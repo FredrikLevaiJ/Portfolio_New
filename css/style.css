@@ -1,39 +1,67 @@
 * {
-    display: block;
     margin: 0;
     padding: 0;
-    background-color: black;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: black;
     color: white;
 }
 
 header {
-    margin: auto;
-    width: 80%;
     position: fixed;
+    width: 80%;
+    
+    left: 50%;
+    transform: translateX(-50%);
+
+    background-color: black;
+    z-index: 1000;
+
+    padding: 1rem;
 }
 
 header nav {
+    width: fit-content;
+    margin: auto;
+    border: 2px solid white;
+    border-radius: 8px;
+    padding: 10px 20px;
+}
+
+header nav ul {
     margin: auto;
     display: flex;
+    list-style: none;
 }
 
-header nav li {
+header nav ul li {
     margin: auto;
 }
 
-header nav li a {
+header nav ul li a {
     text-decoration: none;
     margin: 0 10px;
+    color: white;
+    transition: 0.2s ease;
+}
+
+header nav ul li a:hover {
+    color: #4ea8ff;
 }
 
 main {
     margin: auto;
     width: 80%;
+
+    padding-top: 80px;
 }
 
 section {
     margin: auto;
-    width: 80%;
     height: 100vh;
     padding-top: 150px;
+    scroll-margin-top: 100px;
 }
