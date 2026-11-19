@@ -8,73 +8,135 @@
 </head>
 <body>
     <header>
-        <nav>
+        <button id="menu-btn" class="menu-btn" aria-label="Öppna navigationsmeny" aria-expanded="false" aria-controls="main-nav">
+            ☰
+        </button>
+        <nav id="main-nav">
             <ul>
-                <li><a href="#hero">Start</a></li>
+                <li><a href="#hero" class="active">Start</a></li>
                 <li><a href="#about">Om mig</a></li>
                 <li><a href="#skills">Kompetenser</a></li>
                 <li><a href="#projects">Projekt</a></li>
                 <li><a href="#contact">Kontakt</a></li>
-                <li><button id="theme-btn">💡</button></li>
             </ul>
-            
         </nav>
+        <button id="theme-btn" aria-label="Växla mellan mörkt och ljust tema" title="Tänd ljuset"></button>
     </header>
 
     <main>
-        <section id="hero">
-            <img src="#" alt="Bild på Fredrik Levai Jansson">
-            <h1>Fredrik Levai Jansson</h1>
-            <h2>Junior .NET-utvecklare</h2>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Fredrik Levai Jansson</h1>
+                    <h2>.NET-utvecklare under utbildning på TUC</h2>
+
+                    <p>
+                        Tidigare kock med över 10 års erfarenhet av teamwork och problemlösning.
+                        Idag utbildar jag mig till .NET-utvecklare och bygger moderna webbapplikationer med C#, 
+                        React och ASP.NET.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects">Se mina projekt</a>
+                        <a href="#contact">Kontakta mig</a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://github.com/FredrikLevaiJ" target="_blank">💻 GitHub</a>
+                        <a href="https://linkedin.com/in/fredrik-levai-jansson-954197301/" target="_blank">💼 LinkedIn</a>
+                    </div>
+                </div>
+                <img src="./img/photo_of_flj.png" alt="Bild på Fredrik Levai Jansson" class="hero-image">
+            </div>
         </section>
 
         <section id="about">
-            <h2>Om mig</h2>
-            <img src="#" alt="Bild på Fredrik Levai Jansson">
-            <p class="summary">
-                Tidigare kock med över 10 års erfarenhet av problemlösning och samarbete. 
-                Idag studerar jag systemutveckling och bygger moderna webb- och .NET-applikationer.
-            </p>
-            <p class="aboutme">
-                Hej! Jag heter Fredrik Levai Jansson och är blivande systemutvecklare med fokus på .NET och webbutveckling. 
-                Efter flera år inom restaurangbranschen valde jag att byta karriär för att följa mitt stora intresse för teknik och problemlösning. 
-                Idag utbildar jag mig för att utveckala webbapplikationer med HTML, CSS, JavaScript och C#, och jag drivs av att skapa användarvänliga, 
-                genomtänkta och funktionella digitala lösningar.
-            </p>
-            <a href="#" class="cv">Hämta mitt CV</a>
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Om mig</h2>
+
+                    <p class="about-summary">
+                        Från köket till kod.
+                    </p>
+
+                    <p>
+                        Under mer än 10 år arbetade jag som kock, där jag 
+                        utvecklade förmågor som problemlösning, 
+                        kommunikation och att leverera resultat även under 
+                        högt tempo och press.
+                    </p>
+
+                    <p>
+                        Intresset för teknik har alltid funnits där, och 
+                        idag utbildar jag mig till systemutvecklare med 
+                        fokus på .NET och webbutveckling på TUC.
+                    </p>
+
+                    <p>
+                        Jag trivs bäst när jag får skapa lösningar som gör 
+                        komplexa problem enklare för användaren, oavsett om 
+                        det handlar om backend i C#, databaser eller modern 
+                        frontendutveckling med React.
+                    </p>
+
+                    <div class="about-stats">
+
+                        <div class="stat-card">
+                        <h3>10+</h3>
+                        <p>År som kock</p>
+                        </div>
+                        
+                        <div class="stat-card">
+                        <h3>TUC</h3>
+                        <p>systemutveckling .NET</p>
+                        </div>
+
+                        <div class="stat-card">
+                        <h3>3+</h3>
+                        <p>Portfolio-projekt</p>
+                        </div>
+
+                    </div>
+                    
+                    <a href="./files/CV - Fredrik Levai Jansson.pdf" class="cv-btn">Hämta mitt CV</a>
+                </div>
+            </div>
         </section>
 
         <section id="skills">
             <h2>Kompetenser</h2>
-            <table>
-                <thead>
-                    <th>Frontend</th>
-                    <th>Backend</th>
-                    <th>Verktyg</th>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>HTML5</td>
-                        <td>C#</td>
-                        <td>Git</td>
-                    </tr>
-                    <tr>
-                        <td>CSS3</td>
-                        <td>ASP.NET Core</td>
-                        <td>GitHub</td>
-                    </tr>
-                    <tr>
-                        <td>JavaScript</td>
-                        <td>MSSQL</td>
-                        <td>Azure</td>
-                    </tr>
-                    <tr>
-                        <td></td>
-                        <td></td>
-                        <td>Visual Studio</td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>FrontEnd</h3>
+                    <ul>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>React</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Backend</h3>
+                    <ul>
+                        <li>C#</li>
+                        <li>ASP.NET</li>
+                        <li>MSSQL</li>
+                        <li>Entity Framework</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Verktyg</h3>
+                    <ul>
+                        <li>Git/GitHub</li>
+                        <li>Visual Studio</li>
+                        <li>VS Code</li>
+                        <li>Azure</li>
+                    </ul>
+                </div>
+            </div>
+
         </section>
 
         <section id="projects">
@@ -84,66 +146,166 @@
                 representerar mina kunskaper och mitt
                 intresse för systemutveckling.
             </p>
+            <div class="projects-grid">
 
-            <article class="project-card">
-                <img src="#" alt="Skärmbild på Projekt 1">
-                
-                <div class="projects-grid">
-                
+                <article class="project-card">
+                    <img src="./img/news_website.png" alt="Skärmbild på Nyhets-skolprojekt">
+
                     <div class="project-content">
-                        <h3>Projekt Namn</h3>
+                        <h3>FyraSidor - Nyhets-skolprojekt</h3>
+
                         <p>
-                            Beskrivning av projektet
+                            Tillsammans med andra studerande så skapade vi 
+                            denna nyhets-sida. Jag har jobbat både med Frontend 
+                            och Backend.
                         </p>
+
                         <div class="project-tech">
-                            Lista över vad för tekniker som användts
+                            <span>.NET 8</span>
+                            <span>MSSQL</span>
+                            <span>jQuery</span>
+                            <span>Bootstrap</span>
+                            <span>Azure</span>
                         </div>
+
                         <div class="project-links">
-                            <a href="#">GitHub</a>
-                            <a href="">Live Demo</a>
+                            <a href="https://github.com/FredrikLevaiJ/NewsWebsiteProject" class="project-btn">GitHub</a>
                         </div>
                     </div>
-                
-                </div>
-                
-                <a href="https://github.com/FredrikLevaiJ" class="github-btn">Se alla project på GitHub</a>
+                </article>
 
-            </article>
+                <article class="project-card">
+                    <img src="./img/movieshop_movies.png" alt="Skärmbild på Movie Webshop-skolprojekt">
 
+                    <div class="project-content">
+                        <h3>Movie Webshop - Skolprojekt</h3>
+
+                        <p>
+                            Jag skapade denna film webshop själv som ett skolprojekt
+                        </p>
+
+                        <div class="project-tech">
+                            <span>.NET 8</span>
+                            <span>MSSQL</span>
+                            <span>jQuery</span>
+                            <span>Bootstrap</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="https://github.com/FredrikLevaiJ/MovieWebshopProject" class="project-btn">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="./img/news_website.png" alt="Skärmbild på Nyhets-skolprojekt">
+
+                    <div class="project-content">
+                        <h3>FyraSidor - Nyhets-skolprojekt</h3>
+
+                        <p>
+                            Tillsammans med andra studerande så skapade vi 
+                            denna nyhets-sida. Jag har jobbat både med Frontend 
+                            och Backend.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>.NET 8</span>
+                            <span>MSSQL</span>
+                            <span>jQuery</span>
+                            <span>Bootstrap</span>
+                            <span>Azure</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="https://github.com/FredrikLevaiJ/NewsWebsiteProject" class="project-btn">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+                        
+                
+            <a href="https://github.com/FredrikLevaiJ" class="github-btn">Se alla project på GitHub</a>
         </section>
 
         <section id="contact">
-            <h2>Kontakt</h2>
-            <p>
-                Intresserad av att samarbeta eller vill du veta mer om mina projekt?
-                Tveka inte att höra av dig!
-            </p>
-            <a href="mailto:kontakt@fredriklevai.se">📧 kontakt@fredriklevai.se</a>
-            <a href="https://www.linkedin.com/in/fredrik-levai-jansson-954197301/">💼 LinkedIn</a>
-            <a href="https://github.com/FredrikLevaiJ">💻 GitHub</a>
-            <a href="">📍 Norrköping, Sverige</a>
+            <div class="contact-container">
+                <h2>Kontakt</h2>
+
+                <p class="contact-intro">
+                    Söker du en driven .NET utvecklare för praktik, samarbete eller vill du bara veta mer om mina projekt?
+                    Hör gärna av dig!
+                </p>
+
+                <p class="contact-status">
+                    🚀 Söker LIA September 2027
+                </p>
+
+                <div class="contact-grid">
+                    <a href="mailto:kontakt@fredriklevai.se" class="contact-card">
+                        <span>📧</span>
+                        <h3>E-post</h3>
+                        <p>kontakt@fredriklevai.se</p>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/fredrik-levai-jansson-954197301/" target="_blank" class="contact-card">
+                        <span>💼</span>
+                        <h3>LinkedIn</h3>
+                        <p>Mitt professionella nätverk</p>
+                    </a>
+
+                    <a href="https://github.com/FredrikLevaiJ" target="_blank" class="contact-card">
+                        <span>💻</span>
+                        <h3>GitHub</h3>
+                        <p>Se min kod och mina projekt</p>
+                    </a>
+
+                    <div class="contact-card">
+                        <span>📍</span>
+                        <h3>Plats</h3>
+                        <p>Norrköping, Sverige</p>
+                    </div>
+                </div>
+            </div>
         </section>
-        <button id="back-to-top" class="back-to-top">↑</button>
     </main>
 
     <footer>
-        <h3>Fredrik Levai Jansson</h3>
-        <p>Blivande .NET-utvecklare med intresse för webbutveckling och problemlösning.</p>
+        <div class="footer-content">
 
-        <div class="footer-nav">
-            <h4>Navigation</h4>
-            <a href="#about">Om mig</a>
-            <a href="#skills">Kompetenser</a>
-            <a href="#projects">Projekt</a>
-            <a href="#contact">Kontakt</a>
-        </div>
+            <div class="footer-about">
+                <h3>Fredrik Levai Jansson</h3>
 
-        <div class="footer-links">
-            <a href="https://github.com/FredrikLevaiJ">GitHub</a>
-            <a href="https://linkedin.com/in/fredrik-levai-jansson-954197301/">LinkedIn</a>
-            <a href="mailto:kontakt@fredriklevai.se">E-post</a>
+                <p>
+                    .NET-utvecklare under utbildning på TUC med 
+                    bakgrund inom restaurangbranchen och stort 
+                    intresse för webbutveckling och problemlösning.
+                </p>
+            </div>
+
+            <div class="footer-nav">
+                <h4>Navigation</h4>
+
+                <a href="#hero">Startsida</a>
+                <a href="#about">Om mig</a>
+                <a href="#skills">Kompetenser</a>
+                <a href="#projects">Projekt</a>
+                <a href="#contact">Kontakt</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Länkar</h4>
+                <a href="https://github.com/FredrikLevaiJ">💻 GitHub</a>
+                <a href="https://linkedin.com/in/fredrik-levai-jansson-954197301/">💼 LinkedIn</a>
+                <a href="mailto:kontakt@fredriklevai.se">📧 E-post</a>
+                <a href="./files/CV - Fredrik Levai Jansson.pdf" target="_blank">📄 CV</a>
+            </div>
         </div>
-        <p>&copy; 2026 Fredrik Levai Jansson</p>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Fredrik Levai Jansson | Byggd med HTML, CSS & JavaScript</p>
+        </div>
     </footer>
 <script src="./js/script.js"></script>
 </body>
