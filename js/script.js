@@ -7,6 +7,12 @@ menuBtn.addEventListener("click", () => {
 
     menuBtn.setAttribute("aria-expanded", !expanded);
 
+    if (expanded) {
+        menuBtn.setAttribute("aria-label", "Öppna navigationsmeny");
+    } else {
+        menuBtn.setAttribute("aria-label", "Stäng navigationsmeny");
+    }
+
     nav.classList.toggle("show");
 });
 
@@ -61,7 +67,6 @@ window.addEventListener("scroll", () => {
             currentSection = section.id;
         }
     });
-    console.log(currentSection);
     navLinks.forEach((link) => {
         link.classList.remove("active");
 
