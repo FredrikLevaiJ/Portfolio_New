@@ -3,24 +3,87 @@
     padding: 0;
     box-sizing: border-box;
     scroll-behavior: smooth;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#about, #skills, #projects, #contact {
+    padding-top: 100px;
+}
+
+.menu-btn {
+    display: none;
+}
+
+
+#theme-btn {
+    cursor: pointer;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #111;
+    border: 1px solid #333;
+
+    transition: all 0.3s ease;
+}
+#theme-btn:hover {
+    transform: rotate(20deg) scale(1.1);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #4ea8ff;
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
+.menu-btn:focus-visible,
+#theme-btn:focus-visible,
+a:focus-visible {
+    outline: 3px solid #4ea8ff;
+    outline-offset: 3px;
 }
 
 body {
-    background: black;
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(100, 78, 255, 0.12),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at bottom left,
+            rgba(100,78,255,0.08),
+            transparent 40%
+        ),
+        #000;
     color: white;
+
+    transition:
+        background-color 0.5s ease,
+        color 0.5s ease;
 }
 
 header {
     position: fixed;
-    width: 80%;
-    
+    top: 10px;
     left: 50%;
     transform: translateX(-50%);
+
+    display: flex;
+    align-items: center;
+    gap: 1rem;
 
     background-color: black;
     z-index: 1000;
 
+    width: fit-content;
     padding: 1rem;
+
+    border-radius: 16px;
+
+    transition:
+        background-color 0.5s ease,
+        color 0.5s ease;
 }
 
 header nav {
@@ -46,6 +109,7 @@ header nav ul li button {
     border-radius: 6px;
     border: 1px solid white;
     padding: 3px;
+    transition: all 0.3s ease;
 }
 
 header nav ul li button:hover {
@@ -72,10 +136,442 @@ main {
 
 section {
     margin: auto;
-    height: 100vh;
-    padding-top: 150px;
+    min-height: 100vh;
     scroll-margin-top: 100px;
 }
+
+/* Styling för Startsida/Hero Sektionen */
+
+.hero {
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5rem;
+    width: 100%;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 4rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero-text h2 {
+    color: #4ea8ff;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.hero-text p {
+    max-width: 600px;
+    line-height: 1.7;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    color: #cfcfcf;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.hero-buttons a {
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.hero-buttons a:first-child {
+    background: #4ea8ff;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.hero-buttons a:last-child {
+    border: 1px solid #4ea8ff;
+    color: #4ea8ff;
+    transition: all 0.3s ease;
+}
+
+.hero-buttons a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(78, 168, 255, 0.15);
+}
+
+.hero-socials {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.hero-socials a {
+    padding: 0.7rem 1.2rem;
+    border: 1px solid #333;
+    border-radius: 10px;
+    background: #111;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.hero-socials a:hover {
+    border-color: #4ea8ff;
+    color: #4ea8ff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(78, 168, 255, 0.15);
+}
+
+.hero-image {
+    position: relative;
+    width: 450px;
+    max-width: 100%;
+    border-radius: 50%;
+    border: 3px solid #4ea8ff;
+    box-shadow: 0 8px 20px rgba(78, 168, 255, 0.15);
+    transition: all 0.3s ease;
+}
+
+.hero-image:hover {
+    transform: scale(1.02);
+}
+
+/* Styling för Om mig sektionen */
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 5rem;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    margin-bottom: 1rem;
+}
+
+.about-summary {
+    font-size: 1.5rem;
+    color: #4ea8ff;
+    margin-bottom: 1.5rem;
+    font-weight: bold;
+}
+
+.about-text p {
+    line-height: 1.8;
+    margin-bottom: 1rem;
+    max-width: 700px;
+}
+
+.about-stats {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    width: 180px;
+    height: 100px;
+    background: #111;
+    border: 1px solid #333;
+    border-radius: 16px;
+    padding: 1rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    border-color: #4ea8ff;
+    box-shadow: 0 10px 25px rgba(78, 168, 255, 0.15);
+}
+
+.stat-card h3 {
+    color: #4ea8ff;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.stat-card p {
+    color: #cfcfcf;
+    font-size: 0.95rem;
+}
+
+.cv-btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 12px 24px;
+    background: #4ea8ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.cv-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(78, 168, 255, 0.2);
+}
+
+/* Styling för Kompetens Sektionen */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.skill-card {
+    opacity: 0;
+    transform: translateY(50px);
+    background: #111;
+    border: 1px solid #333;
+    border-radius: 16px;
+    padding: 2rem;
+    transition: all 0.6s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: #4ea8ff;
+    box-shadow: 0 10px 25px rgba(78, 168, 255, 0.15);
+}
+
+.skill-card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.skill-card h3 {
+    color: #4ea8ff;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.skill-card ul {
+    list-style: none;
+}
+
+.skill-card li {
+    padding: 0.7rem 0;
+    border-bottom: 1px solid #222;
+}
+
+.skill-card li:last-child {
+    border-bottom: none;
+}
+
+/* Styling för Projekt Sektionen */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.project-card {
+    background: #111;
+    border: 1px solid #333;
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 30px rgba(78, 168, 255, 0.2);
+}
+
+.project-card img {
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+.project-content {
+    padding: 1.5rem;
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+
+    margin: 1rem 0;
+}
+
+.project-tech span {
+    background: #1d1d1d;
+    border: 1px solid #4ea8ff;
+    color: #4ea8ff;
+    padding: 0.3rem 0.8rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+}
+
+.project-btn {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #4ea8ff;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.github-btn {
+    display: block;
+    width: fit-content;
+    margin: 3rem auto 0;
+    padding: 12px 24px;
+    background: #4ea8ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.github-btn:hover {
+    opacity: 0.7;
+}
+
+/* Styling för Kontakt Sektionen */
+
+.contact-container {
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.contact-intro {
+    max-width: 700px;
+    margin: 1.5rem auto 3rem;
+    line-height: 1.7;
+    color: #cfcfcf;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.contact-status {
+    color: #4ea8ff;
+    font-weight: bold;
+    margin-bottom: 2rem;
+}
+
+.contact-card {
+    background: #111;
+    border: 1px solid #333;
+    border-radius: 16px;
+    padding: 2rem;
+    text-decoration: none;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    border-color: #4ea8ff;
+    box-shadow: 0 10px 25px rgba(78, 168, 255, 0.15);
+}
+
+.contact-card span {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.contact-card h3 {
+    color: #4ea8ff;
+    margin-bottom: 0.5rem;
+}
+
+.contact-card p {
+    color: #cfcfcf;
+}
+
+/* Styling för Footer */
+
+footer {
+    margin-top: 5rem;
+    border-top: 1px solid #222;
+    padding: 4rem 0 2rem;
+}
+
+.footer-content {
+    width: 80%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 3rem;
+}
+
+.footer-content h3,
+.footer-content h4 {
+    margin-bottom: 1rem;
+}
+
+.footer-content h4 {
+    color: #4ea8ff;
+}
+
+.footer-about p {
+    color: #cfcfcf;
+    line-height: 1.7;
+    max-width: 400px;
+}
+
+.footer-nav,
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.footer-nav a,
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-nav a:hover,
+.footer-links a:hover {
+    color: #4ea8ff;
+    transform: translateX(5px);
+}
+
+.footer-bottom {
+    margin-top: 3rem;
+    border-top: 1px solid #222;
+    padding-top: 2rem;
+    text-align: center;
+    color: #888;
+}
+
+/* Styling för light theme */
 
 .light-theme {
     background: white;
@@ -83,8 +579,23 @@ section {
 }
 
 body.light-theme {
-    background: white;
-    color: black;
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(78,168,255,.28),
+            transparent 40%
+        ),
+        radial-gradient(
+            circle at bottom left,
+            rgba(78,168,255,.28),
+            transparent 40%
+        ),
+        #f8fafc;
+    color: #1e293b;
+}
+
+body.light-theme header {
+    background: #f8fafc;
 }
 
 body.light-theme a {
@@ -92,8 +603,115 @@ body.light-theme a {
 }
 
 body.light-theme nav {
-    border-color: black;
+    border-color: #cbd5e1;
 }
+
+body.light-theme nav a {
+    color: #1e293b;
+}
+
+body.light-theme nav button {
+    background: white;
+    border-color: #cbd5e1;
+}
+
+body.light-theme .hero-text p {
+    color: #475569;
+}
+
+body.light-theme .hero-socials a {
+    background: white;
+    border-color: #cbd5e1;
+    color: #1e293b;
+}
+
+body.light-theme .hero-socials a:hover {
+    color: #4ea8ff;
+}
+
+body.light-theme .stat-card {
+    background: white;
+    border-color: #cbd5e1;
+}
+
+body.light-theme .stat-card p {
+    color: #475569;
+}
+
+body.light-theme .skill-card {
+    background: white;
+    border-color: #cbd5e1;
+}
+
+body.light-theme .skill-card li {
+    border-bottom: 1px solid #e2e8f0;
+}
+
+body.light-theme .project-card {
+    background: white;
+    border-color: #cbd5e1;
+}
+
+body.light-theme .project-tech span {
+    background: #f1f5f9;
+}
+
+body.light-theme .contact-intro {
+    color: #475569;
+}
+
+body.light-theme .contact-card {
+    background: white;
+    border-color: #cbd5e1;
+    color: #1e293b;
+}
+
+body.light-theme .contact-card p {
+    color: #475569;
+}
+
+body.light-theme footer {
+    border-top-color: #cbd5e1;
+}
+
+body.light-theme .footer-bottom {
+    border-top-color: #cbd5e1;
+}
+
+body.light-theme .footer-about p {
+    color: #475569;
+}
+
+body.light-theme .footer-nav a,
+body.light-theme .footer-links a {
+color: #1e293b;
+}
+
+body.light-theme .footer-bottom {
+    color: #64748b;
+}
+
+body.light-theme #theme-btn {
+    background: white;
+    border-color: #cbd5e1;
+    transform: rotate(180deg);
+}
+body.light-theme #theme-btn:hover {
+    transform: rotate(160deg) scale(1.1);
+}
+
+body.light-theme .menu-btn {
+    background: white;
+    color: black;
+    border-color: #ddd;
+}
+
+body.light-theme nav ul {
+    background: white;
+    border-color: #ddd;
+}
+
+/* Styling för den aktiva sektionen i navbar */
 
 .active {
     color: #4ea8ff;
@@ -109,4 +727,124 @@ body.light-theme nav {
     width: 100%;
     height: 2px;
     background: #4ea8ff;
+}
+
+
+/* Mobil-anpassning */
+
+@media (max-width: 768px) {
+    header {
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .menu-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 42px;
+        height: 42px;
+        background: #111;
+        color: white;
+        border: 1px solid #333;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 1.2rem;
+    }
+
+    nav {
+        
+    }
+
+    nav.show {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 1rem;
+        background: #111;
+        padding: 1.5rem;
+        border: 1px solid #333;
+        border-radius: 16px;
+        padding: 1.5rem;
+    }
+
+    header nav {
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: all 0.3s ease;
+        border: none;
+        padding: 0;
+        background: transparent;
+        max-width:  90vw;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    header nav::-webkit-scrollbar {
+        display: none;
+    }
+
+    header nav ul {
+        flex-wrap: nowrap;
+        white-space: nowrap;
+    }
+
+    header nav ul li a {
+        margin: 0 4px;
+        font-size: 0.9rem;
+    }
+
+    .hero-content {
+        flex-direction: column-reverse;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .hero-image {
+        width: 250px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-socials {
+        justify-content: center;
+    }
+
+    .about-stats {
+        justify-content: center;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-about p {
+        margin: 0 auto;
+    }
 }
