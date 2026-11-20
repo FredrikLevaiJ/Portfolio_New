@@ -514,7 +514,7 @@ footer {
     width: 80%;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-columns: 3fr 1fr 1fr 1fr;
     gap: 3rem;
 }
 
@@ -551,6 +551,11 @@ footer {
 .footer-links a:hover {
     color: #4ea8ff;
     transform: translateX(5px);
+}
+
+.footer-shortcuts p {
+    color: #cfcfcf;
+    margin-bottom: 0.8rem;
 }
 
 .footer-bottom {
