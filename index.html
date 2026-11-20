@@ -181,7 +181,7 @@
                         <h3>Movie Webshop - Skolprojekt</h3>
 
                         <p>
-                            Jag skapade denna film webshop själv som ett skolprojekt
+                            Jag skapade denna film webshop själv som ett skolprojekt.
                         </p>
 
                         <div class="project-tech">
@@ -198,27 +198,51 @@
                 </article>
 
                 <article class="project-card">
-                    <img src="./img/news_website.png" alt="Skärmbild på Nyhets-skolprojekt">
+                    <img src="./img/resizeimage_app.png" alt="Skärmbild på Azure Funktion för att ändra Bildstorlek">
 
                     <div class="project-content">
-                        <h3>FyraSidor - Nyhets-skolprojekt</h3>
+                        <h3>Resize Image Function - Blobtrigger Azure funktion</h3>
 
                         <p>
-                            Tillsammans med andra studerande så skapade vi 
-                            denna nyhets-sida. Jag har jobbat både med Frontend 
-                            och Backend.
+                            Funktionen körs automatiskt när en ny bild laddas upp till Azure Blob Storage. 
+                            Den läser in bilden, ändrar storleken till 500 x 300 pixlar och sparar sedan 
+                            den bearbetade bilden som en PNG-fil i en annan lagringscontainer.
                         </p>
 
                         <div class="project-tech">
                             <span>.NET 8</span>
-                            <span>MSSQL</span>
-                            <span>jQuery</span>
-                            <span>Bootstrap</span>
                             <span>Azure</span>
                         </div>
 
                         <div class="project-links">
-                            <a href="https://github.com/FredrikLevaiJ/NewsWebsiteProject" target="_blank" rel="noopener noreferrer" class="project-btn">GitHub</a>
+                            <a href="https://github.com/FredrikLevaiJ/ResizeImageFunction" target="_blank" rel="noopener noreferrer" class="project-btn">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="./img/react_project_dashboard.png" alt="Skärmbild på React projektet TechUp Inventory Portal">
+
+                    <div class="project-content">
+                        <h3>Techup Inventory Portal - React-Skolprojet</h3>
+
+                        <p>
+                            Tillsammans med andra studerande så skapade vi 
+                            denna portal för produkthantering. Jag har jobbat både med Frontend 
+                            och Backend på detta projekt.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>JavaScript</span>
+                            <span>React Router</span>
+                            <span>CSS3</span>
+                        </div>
+
+                        <div class="project-links">
+                            <span class="project-coming-soon">
+                                GitHub kommer snart
+                            </span>
                         </div>
                     </div>
                 </article>
@@ -307,6 +331,12 @@
             <p>&copy; 2026 Fredrik Levai Jansson | Byggd med HTML, CSS & JavaScript</p>
         </div>
     </footer>
-<script src="./js/script.js"></script>
+
+    <div id="image-modal" class="image-modal">
+        <span id="close-modal">&times;</span>
+        <img id="modal-image" src="" alt="Förstorad projektbild">
+    </div>
+
+    <script src="./js/script.js"></script>
 </body>
 </html>
