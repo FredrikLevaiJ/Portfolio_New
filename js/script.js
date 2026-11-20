@@ -26,6 +26,7 @@ document.querySelectorAll("#main-nav a")
     });
 
 
+
 // Funktion för att ändra tema på sidan
 const themeBtn = document.querySelector("#theme-btn");
 
@@ -76,9 +77,12 @@ window.addEventListener("scroll", () => {
     });
 });
 
+
+
 // Funktion som lägger till och tarbort klassen show när kompetenskorten visas på sidan eller ej
 const cards = document.querySelectorAll(".skill-card");
 
+// Observerar när kompetenskorten syns på sidan och startar deras animation.
 const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
         if (entry.isIntersecting) {
@@ -96,6 +100,8 @@ const observer = new IntersectionObserver((entries) => {
 });
 
 observer.observe(document.querySelector("#skills"))
+
+
 
 // Funktion för modal
 const projectImages = document.querySelectorAll(".project-card img");
