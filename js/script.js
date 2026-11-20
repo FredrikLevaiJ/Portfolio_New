@@ -127,3 +127,24 @@ modal.addEventListener("click", (e) => {
         modal.classList.remove("show");
     }
 });
+
+
+
+// Funktion för att navigera genom hemsidan med 1 2 3 4 5
+document.addEventListener("keydown", (e) => {
+    if (e.altKey && e.key === "1") {
+        document.querySelector("#hero").scrollIntoView({ behavior: "smooth" });
+    }
+    if (e.altKey && e.key === "2") {
+        document.querySelector("#about").scrollIntoView({ behavior: "smooth" });
+    }
+    if (e.altKey && e.key === "3") {
+        document.querySelector("#skills").scrollIntoView({ behavior: "smooth" });
+    }
+    if (e.altKey && e.key === "4") {
+        document.querySelector("#projects").scrollIntoView({ behavior: "smooth" });
+    }
+    if (e.altKey && e.key === "5") {
+        document.querySelector("#contact").scrollIntoView({ behavior: "smooth" });
+    }
+})
