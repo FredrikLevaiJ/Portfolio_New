@@ -752,9 +752,11 @@ body.light-theme nav ul {
 
 @media (max-width: 768px) {
     header {
-        width: 90%;
+        width: fit-content;
+        left: 16px;
+        transform: none;
         display: flex;
-        justify-content: space-between;
+        justify-content: flex-start;
         align-items: center;
     }
 
@@ -791,10 +793,10 @@ body.light-theme nav ul {
         position: absolute;
         top: 60px;
         left: 16px;
-        width: 60%;
+        width: 150%;
         opacity: 0;
         visibility: hidden;
-        transform: translateY(-10px);
+        transform: translateY(-20px);
         transition: all 0.3s ease;
         border: none;
         padding: 0;
