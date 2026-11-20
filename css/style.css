@@ -51,10 +51,15 @@ body {
             transparent 35%
         ),
         radial-gradient(
-            circle at bottom left,
-            rgba(100,78,255,0.08),
+            circle at bottom right,
+            rgba(100,78,255,0.12),
             transparent 40%
         ),
+        radial-gradient(
+            circle at center left,
+            rgba(100,78,255,0.12),
+            transparent 50%
+        )
         #000;
     color: white;
 
@@ -617,14 +622,19 @@ body.light-theme {
     background:
         radial-gradient(
             circle at top right,
-            rgba(78,168,255,.28),
+            rgba(78,168,255,.25),
             transparent 40%
         ),
         radial-gradient(
-            circle at bottom left,
-            rgba(78,168,255,.28),
+            circle at bottom right,
+            rgba(78,168,255,.25),
             transparent 40%
         ),
+        radial-gradient(
+            circle at center left,
+            rgba(78,168,255,.25),
+            transparent 40%
+        )
         #f8fafc;
     color: #1e293b;
 }
