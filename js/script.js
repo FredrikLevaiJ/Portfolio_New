@@ -16,7 +16,7 @@ menuBtn.addEventListener("click", () => {
     nav.classList.toggle("show");
 });
 
-// Stäng menyn när man klickar på en länk
+// Stäng hamburgarmenyn när man klickar på en länk
 document.querySelectorAll("#main-nav a")
     .forEach(link => {
         link.addEventListener("click", () => {
@@ -96,3 +96,28 @@ const observer = new IntersectionObserver((entries) => {
 });
 
 observer.observe(document.querySelector("#skills"))
+
+// Funktion för modal
+const projectImages = document.querySelectorAll(".project-card img");
+const modal = document.querySelector("#image-modal");
+const modalImage = document.querySelector("#modal-image");
+const closeModal = document.querySelector("#close-modal");
+
+projectImages.forEach((image) => {
+    image.addEventListener("click", () => {
+        modal.classList.add("show");
+        modalImage.src = image.src;
+        modalImage.alt = image.alt;
+    });
+});
+
+closeModal.addEventListener("click", () => {
+    modal.classList.remove("show");
+});
+
+// Stänger modalen genom att klicka utanför bilden
+modal.addEventListener("click", (e) => {
+    if (e.target === modal) {
+        modal.classList.remove("show");
+    }
+});
