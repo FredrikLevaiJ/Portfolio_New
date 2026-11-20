@@ -89,7 +89,7 @@ header {
 header nav {
     width: fit-content;
     margin: auto;
-    border: 2px solid white;
+    border: 2px solid #555;
     border-radius: 8px;
     padding: 10px 20px;
 }
@@ -192,7 +192,7 @@ section {
 
 .hero-buttons a:first-child {
     background: #4ea8ff;
-    color: white;
+    color: black;
     transition: all 0.3s ease;
 }
 
@@ -313,7 +313,7 @@ section {
     margin-top: 1rem;
     padding: 12px 24px;
     background: #4ea8ff;
-    color: white;
+    color: black;
     text-decoration: none;
     border-radius: 8px;
     transition: all 0.3s ease;
@@ -429,7 +429,7 @@ section {
     display: inline-block;
     padding: 10px 18px;
     background: #4ea8ff;
-    color: white;
+    color: black;
     border-radius: 8px;
     text-decoration: none;
 }
@@ -448,7 +448,7 @@ section {
     margin: 3rem auto 0;
     padding: 12px 24px;
     background: #4ea8ff;
-    color: white;
+    color: black;
     text-decoration: none;
     border-radius: 8px;
     font-weight: bold;
