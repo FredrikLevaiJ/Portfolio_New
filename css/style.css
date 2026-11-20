@@ -14,7 +14,6 @@
     display: none;
 }
 
-
 #theme-btn {
     cursor: pointer;
     width: 42px;
@@ -25,6 +24,7 @@
 
     transition: all 0.3s ease;
 }
+
 #theme-btn:hover {
     transform: rotate(20deg) scale(1.1);
 }
@@ -34,13 +34,6 @@ button:focus-visible {
     outline: 3px solid #4ea8ff;
     outline-offset: 3px;
     border-radius: 6px;
-}
-
-.menu-btn:focus-visible,
-#theme-btn:focus-visible,
-a:focus-visible {
-    outline: 3px solid #4ea8ff;
-    outline-offset: 3px;
 }
 
 body {
@@ -109,18 +102,6 @@ header nav ul li {
     margin: auto;
 }
 
-header nav ul li button {
-    background: black;
-    border-radius: 6px;
-    border: 1px solid white;
-    padding: 3px;
-    transition: all 0.3s ease;
-}
-
-header nav ul li button:hover {
-    background: #4ea8ff;
-}
-
 header nav ul li a {
     text-decoration: none;
     margin: 0 10px;
@@ -145,7 +126,28 @@ section {
     scroll-margin-top: 100px;
 }
 
+.primary-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #4ea8ff;
+    color: black;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(78, 168, 255, 0.15);
+}
+
+
+
+
+
+/* ------------------------------------ */
 /* Styling för Startsida/Hero Sektionen */
+/* ------------------------------------ */
 
 .hero {
     display: flex;
@@ -195,23 +197,6 @@ section {
     transition: 0.3s;
 }
 
-.hero-buttons a:first-child {
-    background: #4ea8ff;
-    color: black;
-    transition: all 0.3s ease;
-}
-
-.hero-buttons a:last-child {
-    border: 1px solid #4ea8ff;
-    color: #4ea8ff;
-    transition: all 0.3s ease;
-}
-
-.hero-buttons a:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 20px rgba(78, 168, 255, 0.15);
-}
-
 .hero-socials {
     display: flex;
     gap: 1rem;
@@ -249,7 +234,13 @@ section {
     transform: scale(1.02);
 }
 
+
+
+
+
+/* ---------------------------- */
 /* Styling för Om mig sektionen */
+/* ---------------------------- */
 
 .about-content {
     display: flex;
@@ -283,6 +274,7 @@ section {
     gap: 1rem;
     margin-top: 2rem;
     flex-wrap: wrap;
+    margin-bottom: 30px;
 }
 
 .stat-card {
@@ -313,23 +305,13 @@ section {
     font-size: 0.95rem;
 }
 
-.cv-btn {
-    display: inline-block;
-    margin-top: 1rem;
-    padding: 12px 24px;
-    background: #4ea8ff;
-    color: black;
-    text-decoration: none;
-    border-radius: 8px;
-    transition: all 0.3s ease;
-}
 
-.cv-btn:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 20px rgba(78, 168, 255, 0.2);
-}
 
+
+
+/* ------------------------------- */
 /* Styling för Kompetens Sektionen */
+/* ------------------------------- */
 
 .skills-grid {
     display: grid;
@@ -378,7 +360,13 @@ section {
     border-bottom: none;
 }
 
+
+
+
+
+/* ----------------------------- */
 /* Styling för Projekt Sektionen */
+/* ----------------------------- */
 
 .projects-grid {
     display: grid;
@@ -417,7 +405,6 @@ section {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
-
     margin: 1rem 0;
 }
 
@@ -430,15 +417,6 @@ section {
     font-size: 0.85rem;
 }
 
-.project-btn {
-    display: inline-block;
-    padding: 10px 18px;
-    background: #4ea8ff;
-    color: black;
-    border-radius: 8px;
-    text-decoration: none;
-}
-
 .project-coming-soon {
     display: inline-block;
     padding: 10px 18px;
@@ -447,23 +425,20 @@ section {
     color: #aaa;
 }
 
-.github-btn {
-    display: block;
-    width: fit-content;
-    margin: 3rem auto 0;
-    padding: 12px 24px;
-    background: #4ea8ff;
-    color: black;
-    text-decoration: none;
-    border-radius: 8px;
-    font-weight: bold;
+.all-projects-link {
+    display: flex;
+    margin-top: 30px;
+    align-items: center;
+    justify-content: center;
 }
 
-.github-btn:hover {
-    opacity: 0.7;
-}
 
+
+
+
+/* ----------------------------- */
 /* Styling för Kontakt Sektionen */
+/* ----------------------------- */
 
 .contact-container {
     text-align: center;
@@ -521,7 +496,13 @@ section {
     color: #cfcfcf;
 }
 
+
+
+
+
+/* ------------------ */
 /* Styling för Footer */
+/* ------------------ */
 
 footer {
     margin-top: 5rem;
@@ -580,7 +561,13 @@ footer {
     color: #888;
 }
 
+
+
+
+
+/* --------------------- */
 /* Modal för projektbild */
+/* --------------------- */
 
 .image-modal {
     display: none;
@@ -611,10 +598,15 @@ footer {
     cursor: pointer;
 }
 
+
+
+
+
+/* ----------------------- */
 /* Styling för light theme */
+/* ----------------------- */
 
 .light-theme {
-    background: white;
     color: black;
 }
 
@@ -647,12 +639,10 @@ body.light-theme a {
     color: black;
 }
 
+body.light-theme footer,
+body.light-theme .footer-bottom,
 body.light-theme nav {
     border-color: #cbd5e1;
-}
-
-body.light-theme nav a {
-    color: #1e293b;
 }
 
 body.light-theme nav button {
@@ -660,7 +650,11 @@ body.light-theme nav button {
     border-color: #cbd5e1;
 }
 
-body.light-theme .hero-text p {
+body.light-theme .hero-text p,
+body.light-theme .stat-card p,
+body.light-theme .contact-intro,
+body.light-theme .contact-card p,
+body.light-theme .footer-about p {
     color: #475569;
 }
 
@@ -674,16 +668,10 @@ body.light-theme .hero-socials a:hover {
     color: #4ea8ff;
 }
 
-body.light-theme .stat-card {
-    background: white;
-    border-color: #cbd5e1;
-}
-
-body.light-theme .stat-card p {
-    color: #475569;
-}
-
-body.light-theme .skill-card {
+body.light-theme .stat-card,
+body.light-theme .skill-card,
+body.light-theme .project-card,
+body.light-theme .contact-card {
     background: white;
     border-color: #cbd5e1;
 }
@@ -692,44 +680,14 @@ body.light-theme .skill-card li {
     border-bottom: 1px solid #e2e8f0;
 }
 
-body.light-theme .project-card {
-    background: white;
-    border-color: #cbd5e1;
-}
-
 body.light-theme .project-tech span {
     background: #f1f5f9;
 }
 
-body.light-theme .contact-intro {
-    color: #475569;
-}
-
-body.light-theme .contact-card {
-    background: white;
-    border-color: #cbd5e1;
-    color: #1e293b;
-}
-
-body.light-theme .contact-card p {
-    color: #475569;
-}
-
-body.light-theme footer {
-    border-top-color: #cbd5e1;
-}
-
-body.light-theme .footer-bottom {
-    border-top-color: #cbd5e1;
-}
-
-body.light-theme .footer-about p {
-    color: #475569;
-}
-
 body.light-theme .footer-nav a,
-body.light-theme .footer-links a {
-color: #1e293b;
+body.light-theme .footer-links a,
+body.light-theme nav a {
+    color: #1e293b;
 }
 
 body.light-theme .footer-bottom {
@@ -756,7 +714,13 @@ body.light-theme nav ul {
     border-color: #ddd;
 }
 
+
+
+
+
+/* ----------------------------------------- */
 /* Styling för den aktiva sektionen i navbar */
+/* ----------------------------------------- */
 
 .active {
     color: #4ea8ff;
@@ -765,7 +729,6 @@ body.light-theme nav ul {
 
 .active::after {
     content: "";
-
     position: absolute;
     left: 0;
     bottom: -5px;
@@ -775,7 +738,12 @@ body.light-theme nav ul {
 }
 
 
+
+
+
+/* ---------------- */
 /* Mobil-anpassning */
+/* ---------------- */
 
 @media (max-width: 768px) {
     header {
@@ -799,10 +767,6 @@ body.light-theme nav ul {
         font-size: 1.2rem;
     }
 
-    nav {
-        
-    }
-
     nav.show {
         opacity: 1;
         visibility: visible;
@@ -816,14 +780,13 @@ body.light-theme nav ul {
         padding: 1.5rem;
         border: 1px solid #333;
         border-radius: 16px;
-        padding: 1.5rem;
     }
 
     header nav {
         position: absolute;
         top: 60px;
-        left: 0;
-        width: 100%;
+        left: 16px;
+        width: 60%;
         opacity: 0;
         visibility: hidden;
         transform: translateY(-10px);
@@ -832,17 +795,6 @@ body.light-theme nav ul {
         padding: 0;
         background: transparent;
         max-width:  90vw;
-        overflow-x: auto;
-        scrollbar-width: none;
-    }
-
-    header nav::-webkit-scrollbar {
-        display: none;
-    }
-
-    header nav ul {
-        flex-wrap: nowrap;
-        white-space: nowrap;
     }
 
     header nav ul li a {
@@ -860,26 +812,14 @@ body.light-theme nav ul {
         width: 250px;
     }
 
-    .hero-buttons {
-        justify-content: center;
-    }
-
-    .hero-socials {
-        justify-content: center;
-    }
-
+    .hero-buttons,
+    .hero-socials,
     .about-stats {
         justify-content: center;
     }
 
-    .skills-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .projects-grid {
-        grid-template-columns: 1fr;
-    }
-
+    .skills-grid,
+    .projects-grid,
     .contact-grid {
         grid-template-columns: 1fr;
     }
@@ -889,7 +829,4 @@ body.light-theme nav ul {
         text-align: center;
     }
 
-    .footer-about p {
-        margin: 0 auto;
-    }
 }
