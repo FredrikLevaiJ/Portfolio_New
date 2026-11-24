@@ -719,6 +719,10 @@ body.light-theme nav ul {
     border-color: #ddd;
 }
 
+body.light-theme .footer-shortcuts p {
+    color: #222;
+}
+
 
 
 
